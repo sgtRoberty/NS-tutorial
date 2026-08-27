@@ -1,11 +1,19 @@
 ---
 author: Remco Bouckaert
-level: Intermediate
 title: Model selection
 subtitle: Model selection with nested sampling
-beastversion: 2.7.x
 tracerversion: 1.7.2
 nsversion: 1.2.2
+beastversion_tutorial: 2.7.x
+workflow: Validation
+status: current
+keywords:
+- model selection
+- marginal likelihood
+- nested sampling
+- molecular clock
+packages:
+- NS
 ---
 
 
